@@ -1,1 +1,1 @@
-.
+Listas: Estas permiten guardar los diferentes nodos que posee un camino desde el punto incial hacia el punto final, según los pesos que se hayan guardado anteriormente para así poder dar seguimiento al camino y mostrarlos en consola.
