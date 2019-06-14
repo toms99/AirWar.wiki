@@ -1,3 +1,6 @@
+![logo2](https://user-images.githubusercontent.com/18080793/59536799-feff2380-8eb1-11e9-898b-1303484dfa44.gif)
+
+
 Los juegos de disparo, como lo son usuario contra máquina son de lo mas populares a lo largo de la historia, ya que estos representan un reto que va creciendo de manera hacia el usuario, volviendo al juego más interesante. En este caso el combate aéreo, es donde entra una de las áreas de desarrollo de esta línea de juegos, los cuales pueden abarcar desde un simple juego con naves terrestres y con diseño muy básico o avanzando incluyendo realidad virtual y combates de proporciones galácticas.
 
 
