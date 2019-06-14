@@ -26,3 +26,39 @@ computadora.
 
 Como jugador quiero que aparezca el escenario de la partida.
 
+**2. Distribución de historias de usuario por criticidad y secuencia**
+
+**2.1. Historias de usuario por Criticidad.**
+
+**2.2. Plan de iteraciones en forma de desarrollo incremental**
+
+**2.3 Descomposición de cada user story en tareas**
+
+Cliente
+
+Jugador
+
+Disparo
+
+Movimiento (teclado)
+
+Naves: Creación de naves
+
+Velocidad de recarga de fuego
+
+velocidad
+
+Resistencia
+
+
+**Enemigos**
+
+Partida de Nodos
+
+Avance por el  juego
+
+Vida única 
+
+
+**2.4. Asignación de tareas a cada miembro del equipo **
+
