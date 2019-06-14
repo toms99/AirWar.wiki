@@ -28,9 +28,13 @@ Como jugador quiero que aparezca el escenario de la partida.
 
 **2. Distribución de historias de usuario por criticidad y secuencia**
 
+
 **2.1. Historias de usuario por Criticidad.**
 
+![usuario](https://user-images.githubusercontent.com/18080793/59536128-1ccb8900-8eb0-11e9-9482-6e69740f3ea0.gif)
+
 **2.2. Plan de iteraciones en forma de desarrollo incremental**
+![grdos](https://user-images.githubusercontent.com/18080793/59536121-11785d80-8eb0-11e9-9aff-cc0983d7096c.gif)
 
 **2.3 Descomposición de cada user story en tareas**
 
@@ -61,4 +65,5 @@ Vida única
 
 
 **2.4. Asignación de tareas a cada miembro del equipo **
+![fechas](https://user-images.githubusercontent.com/18080793/59536148-2c4ad200-8eb0-11e9-9ea8-cfe4607bc772.gif)
 
