@@ -1,1 +1,3 @@
 Listas: Estas permiten guardar los diferentes nodos que posee un camino desde el punto incial hacia el punto final, según los pesos que se hayan guardado anteriormente para así poder dar seguimiento al camino y mostrarlos en consola.
+
+Grafos: Permiten la creación de caminos en una matriz de adyacencia entre un nodo hacia otro, para llegar a estos y así poder establecer un camino de un punto hacia otro. 
